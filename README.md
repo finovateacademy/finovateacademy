@@ -76,18 +76,14 @@ flowchart LR
 
 </details>
 
-## 🚀 On this GitHub
-
-We plan to share formula sheets, revision notes and small study tools here. **Follow** the page to see them as they arrive.
-
-## 📬 Visit or contact us
+## Visit or contact us
 
 | | |
 |---|---|
-| 📍 **Address** | `Add your address` |
+| 📍 **Address** | `Near H.N.K. School, Rajkot, Gujarat` |
 | 📞 **Phone / WhatsApp** | `Add your number` |
 | ✉️ **Email** | `Add your email` |
-| 📸 **Instagram** | `Add your Instagram link` |
+| 📸 **Instagram** | `https://www.instagram.com/finovateacademy/` |
 
 ---
 
